@@ -4,7 +4,7 @@
 
 Prototype van een employee advocacy platform: een **admin** zet social-mediaposts klaar (afbeelding, video of carrousel) en een **medewerker** neemt ze over om te delen op sociale media.
 
-De opdracht staat in [`docs/opdracht.md`](Opdracht), de werkafspraken in [`AGENTS.md`](https://github.com/nebitje/locinoxCase/blob/main/AGENTS.md).
+De opdracht staat in [`docs/opdracht.md`](https://github.com/nebitje/locinoxCase/blob/main/docs/opdracht.md), de werkafspraken in [`AGENTS.md`](https://github.com/nebitje/locinoxCase/blob/main/AGENTS.md).
 
 > Status: de kernflow (login met twee rollen, posts klaarzetten, overnemen en delen) en de uitbreiding met meerdere talen en varianten werken. Wat niet werkt of niet getest is, staat in [`docs/uitleg.md`](Uitleg).
 
